@@ -1,0 +1,13 @@
+# Driver Monitoring System (DMS) — Python Dependencies
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# Tested on Python 3.10+
+
+opencv-python>=4.8.0
+mediapipe==0.10.14
+ultralytics>=8.0.0
+scipy>=1.11.0
+pygame>=2.5.0
+numpy>=1.24.0
