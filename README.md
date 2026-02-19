@@ -2,6 +2,8 @@
 
 Gerçek zamanlı sürücü izleme sistemi. Webcam üzerinden sürücünün uyuklama, dikkat dağınıklığı ve telefon kullanımı gibi tehlikeli davranışlarını tespit eder ve sesli uyarı verir.
 
+<img width="1595" height="897" alt="image" src="https://github.com/user-attachments/assets/2044a022-b6fb-42ff-b90a-d2156b8ef3e9" />
+
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-green)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10.14-orange)
@@ -20,6 +22,10 @@ Gerçek zamanlı sürücü izleme sistemi. Webcam üzerinden sürücünün uyukl
 | **Sesli Alarm** | Tehlikeli durum algılandığında arka plan thread'inde ses çalar, cooldown ile tekrar tekrar çalması engellenir. |
 
 ---
+<img width="1594" height="895" alt="image" src="https://github.com/user-attachments/assets/fd0c699c-f309-4ede-b3c1-35dd8eab57ee" />
+<img width="1597" height="897" alt="image" src="https://github.com/user-attachments/assets/7fbdc123-de6b-43a8-8ac3-b7fd59a68c39" />
+<img width="1591" height="900" alt="image" src="https://github.com/user-attachments/assets/b7e0a9ac-b563-416b-b29c-4b0b3b9cffa7" />
+
 
 ## Mimari
 
