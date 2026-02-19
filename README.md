@@ -2,15 +2,13 @@
 
 Gerçek zamanlı sürücü izleme sistemi. Webcam üzerinden sürücünün uyuklama, dikkat dağınıklığı ve telefon kullanımı gibi tehlikeli davranışlarını tespit eder ve sesli uyarı verir.
 
-<img width="1595" height="897" alt="image" src="https://github.com/user-attachments/assets/2044a022-b6fb-42ff-b90a-d2156b8ef3e9" />
-
-
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-green)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10.14-orange)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-Nano-red)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
+<img width="1595" height="897" alt="image" src="https://github.com/user-attachments/assets/2044a022-b6fb-42ff-b90a-d2156b8ef3e9" />
 ---
 
 ## Ne Yapar?
